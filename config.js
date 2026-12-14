@@ -1,10 +1,9 @@
-/* Configuración de Firebase del proyecto "betalab" (Consola de Firebase → Configuración del proyecto → Tus apps → Configuración del SDK).
-   Estos datos no son secretos: la seguridad la ponen las reglas de Firestore. */
+/* Configuración de Firebase del proyecto "betalab" (no es secreta: la seguridad la ponen las reglas de Firestore). */
 window.FB_CONFIG = {
-  apiKey: "PON_AQUI_TU_API_KEY",
-  authDomain: "betalab.firebaseapp.com",
-  projectId: "betalab",
-  storageBucket: "betalab.firebasestorage.app",
-  messagingSenderId: "",
-  appId: ""
+  apiKey: "AIzaSyBaaC0_KH3z7PtruCUtgTBAmrpRl3HiB6E",
+  authDomain: "betalab-c9e02.firebaseapp.com",
+  projectId: "betalab-c9e02",
+  storageBucket: "betalab-c9e02.firebasestorage.app",
+  messagingSenderId: "852703552889",
+  appId: "1:852703552889:web:8319c0fc54f7ae6a8fbba8"
 };
